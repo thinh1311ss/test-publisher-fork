@@ -24,4 +24,4 @@ class TestProcessor:
         return count
 
 # Line 27: Base value
-val = 200
+val = format_message("seed")
